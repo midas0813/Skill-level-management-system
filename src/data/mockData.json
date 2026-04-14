@@ -1,0 +1,860 @@
+{
+  "lines": [
+    {
+      "id": "line-a",
+      "name": "ラインA",
+      "skills": [
+        {
+          "id": "skill-a1",
+          "name": "機械セットアップ",
+          "description": "機械の初期設定と準備作業を行います。安全確認、工具の準備、パラメータ設定が含まれます。"
+        },
+        {
+          "id": "skill-a2",
+          "name": "品質検査",
+          "description": "製品の品質基準に基づいた検査を実施します。測定器具の使用と記録が必要です。"
+        },
+        {
+          "id": "skill-a3",
+          "name": "仕上げ作業",
+          "description": "製品の最終仕上げと梱包作業を行います。"
+        }
+      ]
+    },
+    {
+      "id": "line-b",
+      "name": "ラインB",
+      "skills": [
+        {
+          "id": "skill-b1",
+          "name": "準備作業",
+          "description": "作業開始前の材料準備と工程確認を行います。"
+        },
+        {
+          "id": "skill-b2",
+          "name": "加工作業",
+          "description": "指定された加工手順に従って製品を加工します。"
+        },
+        {
+          "id": "skill-b3",
+          "name": "検証作業",
+          "description": "加工後の製品を検証し、基準を満たしているか確認します。"
+        }
+      ]
+    },
+    {
+      "id": "line-c",
+      "name": "ラインC",
+      "skills": [
+        {
+          "id": "skill-c1",
+          "name": "組立作業",
+          "description": "部品を組み立てて製品を完成させます。"
+        },
+        {
+          "id": "skill-c2",
+          "name": "調整作業",
+          "description": "製品の動作確認と微調整を行います。"
+        }
+      ]
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp-1",
+      "name": "山田太郎",
+      "employeeId": "E001",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "inexperienced" }
+        }
+      }
+    },
+    {
+      "id": "emp-2",
+      "name": "佐藤花子",
+      "employeeId": "E002",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-3",
+      "name": "鈴木一郎",
+      "employeeId": "E003",
+      "department": "製造",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "inexperienced" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-4",
+      "name": "田中美咲",
+      "employeeId": "E004",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-5",
+      "name": "高橋健太",
+      "employeeId": "E005",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "trained" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-6",
+      "name": "伊藤優子",
+      "employeeId": "E006",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-7",
+      "name": "渡辺大輔",
+      "employeeId": "E007",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-8",
+      "name": "中村真理",
+      "employeeId": "E008",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-9",
+      "name": "小林誠",
+      "employeeId": "E009",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "inexperienced" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-10",
+      "name": "加藤愛",
+      "employeeId": "E010",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-11",
+      "name": "吉田拓也",
+      "employeeId": "E011",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-12",
+      "name": "山本彩香",
+      "employeeId": "E012",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-13",
+      "name": "佐々木隆",
+      "employeeId": "E013",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "trained" },
+          "skill-c2": { "skillId": "skill-c2", "level": "inexperienced" }
+        }
+      }
+    },
+    {
+      "id": "emp-14",
+      "name": "松本結衣",
+      "employeeId": "E014",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-15",
+      "name": "井上浩二",
+      "employeeId": "E015",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-16",
+      "name": "木村奈々",
+      "employeeId": "E016",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-17",
+      "name": "林健一",
+      "employeeId": "E017",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "inexperienced" },
+          "skill-b3": { "skillId": "skill-b3", "level": "inexperienced" }
+        }
+      }
+    },
+    {
+      "id": "emp-18",
+      "name": "斎藤麻衣",
+      "employeeId": "E018",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-19",
+      "name": "清水翔太",
+      "employeeId": "E019",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-20",
+      "name": "森田由美",
+      "employeeId": "E020",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-21",
+      "name": "池田修平",
+      "employeeId": "E021",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "inexperienced" }
+        }
+      }
+    },
+    {
+      "id": "emp-22",
+      "name": "橋本千尋",
+      "employeeId": "E022",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-23",
+      "name": "石川雄介",
+      "employeeId": "E023",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-24",
+      "name": "山崎恵子",
+      "employeeId": "E024",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-25",
+      "name": "阿部直樹",
+      "employeeId": "E025",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-26",
+      "name": "前田沙織",
+      "employeeId": "E026",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-27",
+      "name": "藤田和也",
+      "employeeId": "E027",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "trained" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-28",
+      "name": "岡田美穂",
+      "employeeId": "E028",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-29",
+      "name": "長谷川剛",
+      "employeeId": "E029",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-30",
+      "name": "村上香織",
+      "employeeId": "E030",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-31",
+      "name": "近藤大樹",
+      "employeeId": "E031",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "trained" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-32",
+      "name": "坂本真由美",
+      "employeeId": "E032",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-33",
+      "name": "遠藤健司",
+      "employeeId": "E033",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-34",
+      "name": "青木理恵",
+      "employeeId": "E034",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-35",
+      "name": "福田裕太",
+      "employeeId": "E035",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-36",
+      "name": "西村彩",
+      "employeeId": "E036",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "inexperienced" }
+        }
+      }
+    },
+    {
+      "id": "emp-37",
+      "name": "三浦正人",
+      "employeeId": "E037",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-38",
+      "name": "藤原優香",
+      "employeeId": "E038",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-39",
+      "name": "太田慎也",
+      "employeeId": "E039",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-40",
+      "name": "平野絵美",
+      "employeeId": "E040",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-41",
+      "name": "小川拓哉",
+      "employeeId": "E041",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "inexperienced" },
+          "skill-a3": { "skillId": "skill-a3", "level": "inexperienced" }
+        }
+      }
+    },
+    {
+      "id": "emp-42",
+      "name": "岩崎舞",
+      "employeeId": "E042",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-43",
+      "name": "原田浩",
+      "employeeId": "E043",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "trained" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-44",
+      "name": "内田明美",
+      "employeeId": "E044",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-45",
+      "name": "柴田竜也",
+      "employeeId": "E045",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-46",
+      "name": "酒井由香",
+      "employeeId": "E046",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-47",
+      "name": "宮本俊介",
+      "employeeId": "E047",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "proficient" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        },
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-48",
+      "name": "横山真奈美",
+      "employeeId": "E048",
+      "department": "製造",
+      "assessments": {
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-49",
+      "name": "野口健太郎",
+      "employeeId": "E049",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-50",
+      "name": "上田梨花",
+      "employeeId": "E050",
+      "department": "品質管理",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "proficient" },
+          "skill-a2": { "skillId": "skill-a2", "level": "proficient" },
+          "skill-a3": { "skillId": "skill-a3", "level": "proficient" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "proficient" },
+          "skill-b2": { "skillId": "skill-b2", "level": "trained" },
+          "skill-b3": { "skillId": "skill-b3", "level": "proficient" }
+        }
+      }
+    },
+    {
+      "id": "emp-51",
+      "name": "杉山誠一",
+      "employeeId": "E051",
+      "department": "製造",
+      "assessments": {
+        "line-c": {
+          "skill-c1": { "skillId": "skill-c1", "level": "proficient" },
+          "skill-c2": { "skillId": "skill-c2", "level": "trained" }
+        }
+      }
+    },
+    {
+      "id": "emp-52",
+      "name": "今井美咲",
+      "employeeId": "E052",
+      "department": "CK",
+      "assessments": {
+        "line-a": {
+          "skill-a1": { "skillId": "skill-a1", "level": "trained" },
+          "skill-a2": { "skillId": "skill-a2", "level": "trained" },
+          "skill-a3": { "skillId": "skill-a3", "level": "trained" }
+        },
+        "line-b": {
+          "skill-b1": { "skillId": "skill-b1", "level": "trained" },
+          "skill-b2": { "skillId": "skill-b2", "level": "inexperienced" },
+          "skill-b3": { "skillId": "skill-b3", "level": "inexperienced" }
+        }
+      }
+    }
+  ]
+}
